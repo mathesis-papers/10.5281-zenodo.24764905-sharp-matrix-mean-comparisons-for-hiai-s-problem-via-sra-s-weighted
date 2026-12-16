@@ -1,0 +1,23 @@
+{
+  "id": "hiai-2025-problem-4-15-sharp-weighted-lin",
+  "revision": 3,
+  "problem_ids": [
+    "hiai-2025-problem-4-15-sharp-weighted-lin"
+  ],
+  "topic": "Sharp parameter ranges for the weighted Rényi and arithmetic power means in Hiai's Problem 4.15",
+  "title": "Sharp matrix mean comparisons for Hiai's problem via Sra's weighted inequality",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "For Hiai's Problem 4.15 (arXiv:2508.20309v2, §4.3, p. 26), we sharpen Sra's weighted singular-value inequality (2026, Theorem 1.1) by an inertia argument and determine the exact comparison ranges for the weighted Rényi and arithmetic power means. At weight 0<α<1, componentwise eigenvalue order and weak majorization hold for positive semidefinite matrices of all sizes exactly when q≥α(1−α)p, and trace order exactly when q≥min{1,α(1−α)p}. Rank-one pairs already give the obstructions in dimension two. Log-majorization transfers the bound to the spectral geometric means in Hiai's Problems 4.31 and 4.39.",
+  "summary": "Settlement.result proves componentwise eigenvalue sufficiency for positive definite inputs. Written proofs give semidefinite extension, sharpness, weak majorization, trace and equality for the Rényi comparison, plus sharp largest-eigenvalue, weak log-majorization and weak majorization thresholds for both spectral geometric means and a sharp trace threshold for the extended mean.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/2c58dab113fafc7e08241eb40e2087753d2d5682/D5/S3/Quantum/Matrix/SharpWeightedLin/Settlement.lean#L922"
+}

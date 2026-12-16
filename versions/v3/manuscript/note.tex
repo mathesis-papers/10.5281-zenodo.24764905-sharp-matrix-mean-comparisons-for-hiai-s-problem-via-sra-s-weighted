@@ -1,0 +1,168 @@
+% Mathesis LaTeX template for research papers and short notes.
+% Shared typography: A4, 11pt, one column, 1in margins, Latin Modern,
+% and a common counter for mathematical environments.
+% Replace the upper-case placeholders and adapt the sections to the argument.
+% There is no required page count, section count or coverage table.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Sharp matrix mean comparisons for Hiai's problem via Sra's weighted inequality},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Matrix mean inequalities; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+% The title states the result and the question it answers.
+\title{Sharp matrix mean comparisons for Hiai's problem\\via Sra's weighted inequality}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{30 November 2026}
+
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\rank}{\operatorname{rank}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+% State the question, principal result, exact scope and proof idea.
+% Mention formal verification here only when it is part of the contribution.
+For Hiai's Problem~4.15 \cite[arXiv:2508.20309v2, \S4.3, p.~26]{hiai}, we sharpen Sra's weighted singular-value inequality (2026, Theorem~1.1) by an inertia argument and determine the exact comparison ranges for the weighted R\'enyi and arithmetic power means. At weight $0<\alpha<1$, componentwise eigenvalue order and weak majorization hold for positive semidefinite matrices of all sizes exactly when $q\geq\alpha(1-\alpha)p$, and trace order exactly when $q\geq\min\{1,\alpha(1-\alpha)p\}$. Rank-one pairs already give the obstructions in dimension two. Log-majorization transfers the bound to the spectral geometric means in Hiai's Problems~4.31 and~4.39.
+\end{abstract}
+
+\section{The three comparisons}
+Let $A,B$ be positive semidefinite complex matrices of the same size, and let $a=1-\alpha$ and $b=\alpha$, with $0<\alpha<1$. Hiai's means \cite[\S2.1]{hiai} are
+\[
+  R_{\alpha,p}=(A^{ap/2} B^{bp} A^{ap/2})^{1/p},
+  \qquad M_{\alpha,q}=(aA^q+bB^q)^{1/q}.
+\]
+Write $\lambda_j$ and $\sigma_j$ for eigenvalues of Hermitian matrices and singular values, respectively, in decreasing order with multiplicity. In \cite[Problem~4.15, \S4.3]{hiai}, Hiai asks to close the gaps in the known parameter ranges for $R_{\alpha,p}\leq_\lambda M_{\alpha,q}$, $R_{\alpha,p}\prec_w M_{\alpha,q}$ and $\tr R_{\alpha,p}\leq\tr M_{\alpha,q}$. Here $\leq_\lambda$ compares each $\lambda_j$, and $\prec_w$ compares the sums of the largest $k$ eigenvalues for every $k$. The problem also asks whether the first two comparisons are equivalent as universal inequalities.
+
+\begin{theorem}\label{thm:main}
+Fix $0<\alpha<1$ and $p,q>0$. For all sizes and all positive semidefinite $A,B$, the precise conditions are
+\begin{align*}
+ R_{\alpha,p}\leq_\lambda M_{\alpha,q} &\quad\Longleftrightarrow\quad q\geq abp,\\
+ R_{\alpha,p}\prec_w M_{\alpha,q} &\quad\Longleftrightarrow\quad q\geq abp,\\
+ \tr R_{\alpha,p}\leq\tr M_{\alpha,q} &\quad\Longleftrightarrow\quad q\geq\min\{1,abp\}.
+\end{align*}
+The same thresholds apply if one quantifies over positive definite inputs. The equivalence between spectral order and weak majorization here is an equivalence of parameter regions.
+\end{theorem}
+
+Hiai gives the necessary conditions for eigenvalue and trace comparisons and proves trace sufficiency for $q\geq1$ \cite[Theorems~4.10 and 4.12 and Proposition~4.11]{hiai}. Lin posed the weighted singular-value inequality in \cite[\S5, Conjecture~5.2]{lin}; Sra proved it at exponent $1/2$ \cite[Theorem~1.1]{sra}. This gives the eigenvalue comparison for $q\geq p/4$ at every weight: apply Sra's theorem to $A^{p/4},B^{p/4}$ and use monotonicity in $q$. At equal weights the endpoint is Drury's inequality \cite{drury}, so the midpoint ranges, and hence the ranges when one requires uniformity over all weights, already follow from these bounds. We adapt Sra's rank-reduction and inertia method \cite[\S2]{sra} to the sharp fixed-weight exponent $2ab$, reaching $abp\leq q<p/4$ when $a\ne b$.
+
+\section{The sharp spectral endpoint}
+\begin{lemma}\label{lem:endpoint}
+If $a,b>0$, $a+b=1$, and $X,Y\geq0$, then for every $j$,
+\begin{equation}\label{eq:endpoint}
+ \sigma_j\bigl(X^{1/(2b)}Y^{1/(2a)}\bigr)^{2ab}
+       \leq \lambda_j(aX+bY).
+\end{equation}
+\end{lemma}
+\begin{proof}
+By continuity it suffices that $X,Y>0$. Both sides of \eqref{eq:endpoint} scale by the same factor under common positive scaling. It suffices to prove $\lambda_j(aX+bY)\geq1$ when
+\[
+ \lambda_j(T)\geq1,\qquad T=X^{1/(2b)} Y^{1/a} X^{1/(2b)},
+\]
+and $H=aX-I$ is invertible. In fact, for the original pair one can choose positive thresholds $s$ tending up to the left side of \eqref{eq:endpoint}, avoiding the finitely many eigenvalues of $aX$, and normalize $(X,Y)$ by $s$.
+
+Let $E$ be the projection onto $j$ orthonormal eigenvectors for the $j$ largest eigenvalues of $T$. Then $T\geq E$, so $Y^{1/a}\geq K:=X^{-1/(2b)} E X^{-1/(2b)}$ by congruence and $Y\geq K^a$ by L\"owner--Heinz. Choose an isometry $J:\mathbb C^j\to\mathbb C^n$ onto $\operatorname{ran}K$. With $S=J^*X^{1/b}J>0$ we have $K=JS^{-1}J^*$. Indeed, $KX^{1/b}K=K$ by $E^2=E$; writing $K=JLJ^*$ with $L>0$ gives $LSL=L$. Therefore
+\[
+ aX+bY-I\ \geq\ H+JWJ^*,\qquad W=bS^{-a}>0.
+\]
+We show that $H+JWJ^*$ has at least $j$ nonnegative eigenvalues.
+
+For a Hermitian matrix let $n_+$, $n_{\geq0}$ and $n_{\leq0}$ denote the counts of positive, nonnegative and nonpositive eigenvalues. The block matrix $\left(\begin{smallmatrix}H&J\\J^*&-W^{-1}\end{smallmatrix}\right)$ is congruent both to $\operatorname{diag}(H+JWJ^*,-W^{-1})$ and to $\operatorname{diag}(H,-G)$, where $G=W^{-1}+J^*H^{-1}J$. Since $H$ is invertible and $-W^{-1}<0$, the nonnegative counts give
+\begin{equation}\label{eq:inertia}
+ n_{\geq0}(H+JWJ^*)=m+n_{\leq0}(G),\quad
+ m=n_+(H),\quad G=b^{-1}S^a+J^*H^{-1}J.
+\end{equation}
+If $m\geq j$ the conclusion follows. Otherwise let $F$ be the negative spectral subspace of $H$. The subspace $U=\{u:Ju\in F\}$ has dimension at least $j-m$. It suffices, by the variational characterization of eigenvalues, to show $u^*Gu\leq0$ for unit $u\in U$.
+
+Let $\mu$ be the spectral probability measure of $X$ at $Ju$. Its support lies in $[0,1/a)$. Scalar Jensen applied to the spectral measure of $S$ at $u$ gives $u^*S^a u\leq(\int x^{1/b}\,d\mu)^a$. On $[0,1/a)$ the function $x^{a/b}(1-ax)$ is at most $b$: its derivative on the interior is $(a/b)x^{a/b-1}(1-x)$, and the maximum occurs at $x=1$. It follows that
+\[
+ x^{1/b}\leq \frac{bx}{1-ax}
+       =1+\frac{b}{a}\left(\frac{1}{1-ax}-\frac{1}{b}\right).
+\]
+Integrate this inequality and use $t^a\leq 1+a(t-1)$ for $t\geq0$. The result is $(\int x^{1/b}\,d\mu)^a\leq b\int(1-ax)^{-1}\,d\mu$. Since $u^*J^*H^{-1}Ju=-\int(1-ax)^{-1}\,d\mu$, this gives $u^*Gu\leq0$. Equation~\eqref{eq:inertia} and eigenvalue monotonicity now give $\lambda_j(aX+bY)\geq1$.
+\end{proof}
+
+\section{Parameter ranges and sharpness}
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Let $q_0=abp$. Apply Lemma~\ref{lem:endpoint} to $X=A^{q_0}$ and $Y=B^{q_0}$ and raise both sides to $1/q_0$. The left side becomes $\sigma_j(A^{ap/2}B^{bp/2})^{2/p}=\lambda_j(R_{\alpha,p})$, so the eigenvalue comparison holds at $q_0$.
+
+For $q\geq q_0$, put $t=q/q_0\geq1$. For any unit vector $v$, Jensen for the mixture with weights $a,b$ of the spectral measures of $A^{q_0},B^{q_0}$ at $v$ gives
+\[
+ v^*(aA^q+bB^q)v\ \geq\ \bigl(v^*(aA^{q_0}+bB^{q_0})v\bigr)^t.
+\]
+The max--min characterization of $\lambda_j$ then yields $\lambda_j(M_{\alpha,q})\geq\lambda_j(M_{\alpha,q_0})$. Summing proves weak majorization and the trace inequality for $q\geq q_0$. For $q\geq1$ the trace inequality follows independently from \cite[Proposition~4.11]{hiai}, whose $q\geq1$ branch has no restriction on $p>0$.
+
+For sharpness, let $A$ and $B$ be the rank-one projections onto $e_1$ and $(\cos\theta,\sin\theta)$ in $\mathbb C^2$. Their positive powers leave them unchanged. The only possibly nonzero eigenvalue of $R_{\alpha,p}$ is $(\cos^2\theta)^{1/p}$. The two eigenvalues $\mu_+,\mu_-$ of $aA+bB$ have sum $1$ and product $ab\sin^2\theta$, so $\mu_+=1-ab\theta^2+O(\theta^4)$ and $\mu_-=ab\theta^2+O(\theta^4)$. Thus
+\[
+ \lambda_1(R_{\alpha,p})=1-\theta^2/p+O(\theta^4),\qquad
+ \mu_+^{1/q}=1-ab\theta^2/q+O(\theta^4).
+\]
+If $q<abp$, the largest-eigenvalue inequality fails for sufficiently small nonzero $\theta$, as does the first partial-sum inequality. If also $q<1$, then $\mu_-^{1/q}=o(\theta^2)$, so the trace inequality fails as well. In each failure case the inequality is strict in the opposite direction, so replacing both projections by their sums with $\varepsilon I$ for sufficiently small $\varepsilon>0$ gives positive definite counterexamples.
+\end{proof}
+
+\section{Equality and spectral geometric means}
+\begin{corollary}\label{cor:equality}
+Throughout the trace range in Theorem~\ref{thm:main}, equality of traces, equality of the two means, and $A=B$ are equivalent.
+\end{corollary}
+\begin{proof}
+If $q\geq1$, use Hiai's Proposition~4.14. Otherwise $q\geq abp$, so equality of traces forces equality of all the ordered eigenvalues. Since $\ker M_{\alpha,q}=\ker A\cap\ker B$ and $\operatorname{rank} R_{\alpha,p}\leq\min(\operatorname{rank} A,\operatorname{rank} B)$, equality of ranks forces a common kernel. On its orthogonal complement the matrices are positive definite (the zero-dimensional case has $A=B=0$). There $\det R_{\alpha,p}=(\det A)^a(\det B)^b$ and strict concavity of $\log\det$ gives
+\[
+ \log\det M_{\alpha,q}=q^{-1}\log\det(aA^q+bB^q)
+ \ \geq\ a\log\det A+b\log\det B,
+\]
+with equality only if $A^q=B^q$. Thus equality of spectra gives $A=B$, which also suffices. This extends Proposition~4.14 to the sharp trace range. In particular, Theorem~\ref{thm:main} recovers the threshold $1/4$ in Hiai's Example~4.13.
+\end{proof}
+
+Write $S_{\alpha,p}$ and $\widetilde S_{\alpha,p}$ for Hiai's $SG_{\alpha,p}$ and $\widetilde{SG}_{\alpha,p}$, respectively \cite[\S2.1(iv)--(v)]{hiai}. For positive definite inputs, set $D=A^p$, $E=B^p$ and write $\#_t$ for the weighted geometric mean, $X\#_tY=X^{1/2}(X^{-1/2}YX^{-1/2})^tX^{1/2}$, with $\#=\#_{1/2}$. Then
+\[
+ S_{\alpha,p}=\bigl((D^{-1}\# E)^b D(D^{-1}\# E)^b\bigr)^{1/p},\qquad
+ \widetilde S_{\alpha,p}=\bigl((D^{-1}\#_b E)^{1/2}D^{2a}(D^{-1}\#_b E)^{1/2}\bigr)^{1/p}.
+\]
+For $A,B\geq0$ we use Hiai's extension under $s(A)\geq s(B)$, where $s$ is the support projection. Weak log-majorization $\prec_{w\log}$ compares products of the largest $k$ eigenvalues for each $k$; $\prec_{\log}$ also requires equality of the full products.
+
+\begin{corollary}\label{cor:transfer}
+For $0<\alpha<1$ and $p,q>0$, on the full class $s(A)\geq s(B)$, the universal largest-eigenvalue, weak log-majorization, and weak majorization comparisons with $M_{\alpha,q}$ all have the same threshold: $q\geq\max(a,b)p$ for $S_{\alpha,p}$ and $q\geq ap$ for $\widetilde S_{\alpha,p}$. The exact trace threshold for $\widetilde S_{\alpha,p}$ is $q\geq\min(1,ap)$. For $S_{\alpha,p}$ the trace comparison holds if $q\geq\min(1,\max(a,b)p)$ and requires $q\geq\min(1,p/2)$. At equal weights both means have sharp componentwise threshold $q\geq p/2$ and sharp trace threshold $q\geq\min(1,p/2)$.
+\end{corollary}
+\begin{proof}
+Hiai's Propositions~4.25(1) and~4.33(1) bound $S_{\alpha,p}$ by $R_{\alpha,p/\min(a,b)}$ and $\widetilde S_{\alpha,p}$ by $R_{\alpha,p/b}$ in log-majorization. Theorem~\ref{thm:main} bounds each intermediate mean by $M_{\alpha,q}$ componentwise at the respective thresholds, so multiplication of the top $k$ eigenvalues transfers the weak log-majorization. Weak log-majorization implies weak majorization, which implies the largest-eigenvalue comparison; the lower bounds already follow from Hiai's Theorems~4.27 and~4.35 in dimension two. Trace also transfers by weak majorization through the intermediate mean, so its improved sufficient conditions follow from the trace branch of Theorem~\ref{thm:main}; the necessary trace conditions are Hiai's Theorems~4.29 and~4.37. At equal weights the two spectral geometric means have the spectrum of $R_{1/2,2p}$ by the midpoint isospectrality of Fiedler and Pt\'ak \cite[Theorem~3.2, item~8]{fiedlerptak}, recalled in Hiai's Problem~4.31 \cite[\S4.5, p.~38]{hiai}. The identity extends under the same support hypothesis by continuity. Theorem~\ref{thm:main} gives the two exact midpoint thresholds.
+\end{proof}
+
+For unequal weights, the full componentwise comparisons for the spectral geometric means do not follow from the log-majorization step. The bounds above also leave the $S_{\alpha,p}$ trace threshold undetermined wherever its two bounds differ; they do not settle the near-order questions.
+
+\paragraph{Formal statement.}
+The Lean declaration \href{https://github.com/the-omega-institute/trureturing/blob/2c58dab113fafc7e08241eb40e2087753d2d5682/D5/S3/Quantum/Matrix/SharpWeightedLin/Settlement.lean\#L922}{\texttt{Settlement.result}} proves the componentwise inequality for positive definite inputs and $q\geq\alpha(1-\alpha)p$. The semidefinite extension, weak majorization, trace characterization, sharpness, equality, and transfers to spectral geometric means are covered by the written arguments.
+
+\begin{thebibliography}{9}
+% Give checked bibliographic details. Use an actual DOI/arXiv identifier when
+% available, or an ISBN/stable URL with an entry number or version as needed.
+% OEIS entries, MathOverflow questions and problem collections may use URLs.
+\bibitem{hiai} F. Hiai, \emph{Various inequalities between quasi-arithmetic mean and quasi-geometric type means for matrices}, Linear Algebra Appl., \href{https://doi.org/10.1016/j.laa.2025.12.006}{doi:10.1016/j.laa.2025.12.006}. Locators refer to \href{https://arxiv.org/abs/2508.20309v2}{arXiv:2508.20309v2} (2025).
+\bibitem{lin} M. Lin, \emph{On Drury's solution of Bhatia and Kittaneh's question}, Linear Algebra Appl. \textbf{528} (2017), 33--39, \href{https://doi.org/10.1016/j.laa.2016.02.025}{doi:10.1016/j.laa.2016.02.025}; \href{https://arxiv.org/abs/1601.05525v1}{arXiv:1601.05525v1}, \S5, Conjecture~5.2.
+\bibitem{sra} S. Sra, \emph{On Lin's arithmetic--geometric means conjecture for singular values}, \href{https://suvrit.github.io/papers/linconj/linconj-v1.pdf}{author's preprint, v1}, 8 October 2026, Theorem~1.1 and \S2.
+\bibitem{drury} S. W. Drury, \emph{On a question of Bhatia and Kittaneh}, Linear Algebra Appl. \textbf{437} (2012), 1955--1960, \href{https://doi.org/10.1016/j.laa.2012.04.040}{doi:10.1016/j.laa.2012.04.040}.
+\bibitem{fiedlerptak} M. Fiedler and V. Pt\'ak, \emph{A new positive definite geometric mean of two positive definite matrices}, Linear Algebra Appl. \textbf{251} (1997), 1--20, \href{https://doi.org/10.1016/0024-3795(95)00540-4}{doi:10.1016/0024-3795(95)00540-4}.
+\end{thebibliography}
+% Alternatively replace the thebibliography environment above with BibTeX:
+% \bibliographystyle{amsplain}
+% \bibliography{references}
+
+\smallskip
+% Our short notes use CC BY 4.0. For other manuscripts, use the authors'
+% actual approved licence and update the PDF metadata above accordingly.
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

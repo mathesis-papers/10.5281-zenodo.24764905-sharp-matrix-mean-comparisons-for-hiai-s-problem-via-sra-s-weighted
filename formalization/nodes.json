@@ -1,0 +1,164 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:hiai-2025-problem-4-15-sharp-weighted-lin:3:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "2c58dab113fafc7e08241eb40e2087753d2d5682",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/2c58dab113fafc7e08241eb40e2087753d2d5682/D5/S3/Quantum/Matrix/SharpWeightedLin/Settlement.lean#L922"
+      },
+      "lineage": "collected:hiai-2025-problem-4-15-sharp-weighted-lin:s1",
+      "macros": {
+        "\\rank": "\\operatorname{rank}",
+        "\\tr": "\\operatorname{Tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hiai-2025-problem-4-15-sharp-weighted-lin",
+      "scope": "in_scope",
+      "statement": "Fix $0<\\alpha<1$ and $p,q>0$. For all sizes and all positive semidefinite $A,B$, the precise conditions are\n\\begin{align*}\n R_{\\alpha,p}\\leq_\\lambda M_{\\alpha,q} &\\quad\\Longleftrightarrow\\quad q\\geq abp,\\\\\n R_{\\alpha,p}\\prec_w M_{\\alpha,q} &\\quad\\Longleftrightarrow\\quad q\\geq abp,\\\\\n \\tr R_{\\alpha,p}\\leq\\tr M_{\\alpha,q} &\\quad\\Longleftrightarrow\\quad q\\geq\\min\\{1,abp\\}.\n\\end{align*}\nThe same thresholds apply if one quantifies over positive definite inputs. The equivalence between spectral order and weak majorization here is an equivalence of parameter regions.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp matrix mean comparisons for Hiai's problem via Sra's weighted inequality",
+      "toolchain": null,
+      "version": 3,
+      "work": "hiai-2025-problem-4-15-sharp-weighted-lin"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:hiai-2025-problem-4-15-sharp-weighted-lin:3:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "2c58dab113fafc7e08241eb40e2087753d2d5682",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/2c58dab113fafc7e08241eb40e2087753d2d5682/D5/S3/Quantum/Matrix/SharpWeightedLin/Settlement.lean#L922"
+      },
+      "lineage": "collected:hiai-2025-problem-4-15-sharp-weighted-lin:s2",
+      "macros": {
+        "\\rank": "\\operatorname{rank}",
+        "\\tr": "\\operatorname{Tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hiai-2025-problem-4-15-sharp-weighted-lin",
+      "scope": "in_scope",
+      "statement": "If $a,b>0$, $a+b=1$, and $X,Y\\geq0$, then for every $j$,\n\\begin{equation}\n \\sigma_j\\bigl(X^{1/(2b)}Y^{1/(2a)}\\bigr)^{2ab}\n       \\leq \\lambda_j(aX+bY).\n\\end{equation}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp matrix mean comparisons for Hiai's problem via Sra's weighted inequality",
+      "toolchain": null,
+      "version": 3,
+      "work": "hiai-2025-problem-4-15-sharp-weighted-lin"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:hiai-2025-problem-4-15-sharp-weighted-lin:3:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "2c58dab113fafc7e08241eb40e2087753d2d5682",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/2c58dab113fafc7e08241eb40e2087753d2d5682/D5/S3/Quantum/Matrix/SharpWeightedLin/Settlement.lean#L922"
+      },
+      "lineage": "collected:hiai-2025-problem-4-15-sharp-weighted-lin:s3",
+      "macros": {
+        "\\rank": "\\operatorname{rank}",
+        "\\tr": "\\operatorname{Tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hiai-2025-problem-4-15-sharp-weighted-lin",
+      "scope": "in_scope",
+      "statement": "Throughout the trace range in Theorem~\\ref{thm:main}, equality of traces, equality of the two means, and $A=B$ are equivalent.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp matrix mean comparisons for Hiai's problem via Sra's weighted inequality",
+      "toolchain": null,
+      "version": 3,
+      "work": "hiai-2025-problem-4-15-sharp-weighted-lin"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:hiai-2025-problem-4-15-sharp-weighted-lin:3:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "2c58dab113fafc7e08241eb40e2087753d2d5682",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/2c58dab113fafc7e08241eb40e2087753d2d5682/D5/S3/Quantum/Matrix/SharpWeightedLin/Settlement.lean#L922"
+      },
+      "lineage": "collected:hiai-2025-problem-4-15-sharp-weighted-lin:s4",
+      "macros": {
+        "\\rank": "\\operatorname{rank}",
+        "\\tr": "\\operatorname{Tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hiai-2025-problem-4-15-sharp-weighted-lin",
+      "scope": "in_scope",
+      "statement": "For $0<\\alpha<1$ and $p,q>0$, on the full class $s(A)\\geq s(B)$, the universal largest-eigenvalue, weak log-majorization, and weak majorization comparisons with $M_{\\alpha,q}$ all have the same threshold: $q\\geq\\max(a,b)p$ for $S_{\\alpha,p}$ and $q\\geq ap$ for $\\widetilde S_{\\alpha,p}$. The exact trace threshold for $\\widetilde S_{\\alpha,p}$ is $q\\geq\\min(1,ap)$. For $S_{\\alpha,p}$ the trace comparison holds if $q\\geq\\min(1,\\max(a,b)p)$ and requires $q\\geq\\min(1,p/2)$. At equal weights both means have sharp componentwise threshold $q\\geq p/2$ and sharp trace threshold $q\\geq\\min(1,p/2)$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp matrix mean comparisons for Hiai's problem via Sra's weighted inequality",
+      "toolchain": null,
+      "version": 3,
+      "work": "hiai-2025-problem-4-15-sharp-weighted-lin"
+    }
+  ]
+}

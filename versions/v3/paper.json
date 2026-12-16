@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 73680,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "210b1f199f6b2ad8ef3412b8f40b9396e9c7ce5cd4c1e0b6f2ecabfbbd67e82c",
+      "sha256": "210b1f199f6b2ad8ef3412b8f40b9396e9c7ce5cd4c1e0b6f2ecabfbbd67e82c"
+    },
+    "source": {
+      "bytes": 8989,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "cbeeca9839ea2a51a8bad53c5068b99be7c5dec0b5732bc76fe98f4660d0b1c4",
+      "sha256": "cbeeca9839ea2a51a8bad53c5068b99be7c5dec0b5732bc76fe98f4660d0b1c4"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "For Hiai's Problem 4.15 (arXiv:2508.20309v2, §4.3, p. 26), we sharpen Sra's weighted singular-value inequality (2026, Theorem 1.1) by an inertia argument and determine the exact comparison ranges for the weighted Rényi and arithmetic power means. At weight 0<α<1, componentwise eigenvalue order and weak majorization hold for positive semidefinite matrices of all sizes exactly when q≥α(1−α)p, and trace order exactly when q≥min{1,α(1−α)p}. Rank-one pairs already give the obstructions in dimension two. Log-majorization transfers the bound to the spectral geometric means in Hiai's Problems 4.31 and 4.39.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 3,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "2c58dab113fafc7e08241eb40e2087753d2d5682",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/2c58dab113fafc7e08241eb40e2087753d2d5682/D5/S3/Quantum/Matrix/SharpWeightedLin/Settlement.lean#L922"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 73680,
+      "sha256": "210b1f199f6b2ad8ef3412b8f40b9396e9c7ce5cd4c1e0b6f2ecabfbbd67e82c",
+      "url": "/api/v1/collected-papers/hiai-2025-problem-4-15-sharp-weighted-lin/files/pdf?version=3"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-16T20:03:26.571525799Z",
+    "record": "hiai-2025-problem-4-15-sharp-weighted-lin",
+    "repository_name": "10.5281-zenodo.24764905-sharp-matrix-mean-comparisons-for-hiai-s-problem-via-sra-s-weighted",
+    "source": {
+      "bytes": 8989,
+      "sha256": "cbeeca9839ea2a51a8bad53c5068b99be7c5dec0b5732bc76fe98f4660d0b1c4",
+      "url": "/api/v1/collected-papers/hiai-2025-problem-4-15-sharp-weighted-lin/files/source?version=3"
+    },
+    "title": "Sharp matrix mean comparisons for Hiai's problem via Sra's weighted inequality",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-16T20:03:26.571525799Z",
+        "revision": "3",
+        "version": 3,
+        "version_label": null
+      }
+    ],
+    "work": "hiai-2025-problem-4-15-sharp-weighted-lin"
+  }
+}
